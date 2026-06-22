@@ -38,3 +38,17 @@ def find_UPC(first_11_digits):
 while len(upc) != 12 or not upc.isdigit():
     print("Invalid input. Please enter exactly 12 digits.")
     upc = input("Enter a 12-digit UPC: ")
+    first_11 = upc[:11]
+provided_check_digit = int(upc[11])
+
+expected_check_digit = find_UPC(first_11)
+
+print()
+print("The expected check digit is:", expected_check_digit)
+print()
+
+if expected_check_digit == provided_check_digit:
+    print("This is a VALID UPC.")
+else:
+    print("This is an INVALID UPC.")
+    
