@@ -33,3 +33,8 @@ def find_UPC(first_11_digits):
         return 0
     else:
         return 10 - m
+    upc = input("Enter a 12-digit UPC: ")
+
+while len(upc) != 12 or not upc.isdigit():
+    print("Invalid input. Please enter exactly 12 digits.")
+    upc = input("Enter a 12-digit UPC: ")
